@@ -229,4 +229,5 @@ The system was tested under different simulated operating conditions:
 - Manufacturing equipment
 - Small industrial machines
 - Equipment condition monitoring
+- ## simulation link : https://wokwi.com/projects/471357751329523713
 
